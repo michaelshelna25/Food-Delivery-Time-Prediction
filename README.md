@@ -19,7 +19,7 @@ Ever wondered how long a food order will actually take before you hit checkout? 
 
 1. **Clone the repo**
    ```bash
-  [ git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
    cd <your-repo-name>](https://github.com/michaelshelna25/Food-Delivery-Time-Prediction)
    ```
 
