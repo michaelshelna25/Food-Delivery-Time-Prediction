@@ -1,5 +1,7 @@
 # 🛵 Food Delivery Time Prediction
 
+🚀 **Live App:** [Try Food Delivery Time Prediction](https://food-delivery-time-prediction-2crrsd9hz5pzjmweststv5.streamlit.app/)
+
 Ever wondered how long a food order will actually take before you hit checkout? This is a simple Streamlit web app powered by **XGBoost** that estimates delivery time using order details, delivery partner info, and real-time conditions.
 
 ## What It Does
